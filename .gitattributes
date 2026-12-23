@@ -1,0 +1,4 @@
+# Store and check out every text file with LF line endings.
+# Why: I edit on Windows, and Bash scripts and Bazel files with CRLF fail on Linux.
+# This file wins over each machine's core.autocrlf setting.
+* text=auto eol=lf
