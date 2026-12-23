@@ -1,0 +1,22 @@
+# Bazel output (as in upstream rattle/tests/outside)
+/bazel-*
+/MODULE.bazel.lock
+
+# Rattle and Cargo build output
+build/
+target/
+
+# Secrets: these patterns exist before any such file exists
+.env
+.env.*
+*.pem
+*.key
+*token*
+
+# Local tool settings
+.claude/settings.local.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
